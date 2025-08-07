@@ -1,0 +1,21 @@
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.eventInfo {
+  margin-top: 20px;
+  background: #fff5f5;
+  padding: 10px;
+  border-radius: 8px;
+}
